@@ -41,7 +41,7 @@ Then
 cd getar_shooting
 ```
 5. Add the Mysql authentication to getar_shooting/config/database.yml
-
+```
 # MySQL. Versions 5.1.10 and up are supported.
 #
 # Install the MySQL driver
@@ -66,7 +66,6 @@ development:
   database: getar_shooting_development
   username: root
   password: YOUR_PASSWORD_HERE
-```
 # Warning: The database defined as "test" will be erased and
 # re-generated from your development database when you run "rake".
 # Do not set this db to the same as development or production.
